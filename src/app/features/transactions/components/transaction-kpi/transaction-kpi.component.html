@@ -1,0 +1,54 @@
+<div class="mb-4" style="max-width: 1200px;margin: 0 auto;">
+    <div class="kpi-container">
+      <div class="d-flex justify-content-between">
+        <div class="greeting">
+          <h1 style="margin: 0px;color: white;">Welcome, {{ userName() }}</h1>
+          <label style="color: white;">Last Logged In: {{ lastSignedIn() | date }}</label>
+        </div>
+      </div>
+      <div class="d-flex flex-column" style="min-height: 13rem; justify-content: space-between;">
+        <div class="yearly-financials-container grid">
+          <div class="total-balance">
+            <h5 class="kpi-label">Current Balance</h5>
+            <h2 class="kpi-value">{{ totalBalance() | currency }}</h2>
+          </div>
+          <div class="total-balance">
+            <h5 class="kpi-label">Average Transaction</h5>
+            <h2 class="kpi-value">{{ averageTransactionValue() | currency }}</h2>
+          </div>
+          <div class="total-balance">
+            <h5 class="kpi-label">Year-to-Date Savings</h5>
+            <h2 class="kpi-value">{{ ytdSavings() | currency}}</h2>
+          </div>
+        </div>
+        <div class="monthy-financials-container">
+          <div class="date-announcement mb-3 d-flex gap-3 align-items-center">
+            <h5 class="kpi-label">Showing financials for the month of</h5>
+            <button class="remove-styles" (click)="changeMonth(-1)">
+              <mat-icon role="img" class="month-chevrons" aria-hidden="true" data-mat-icon-type="font">chevron_left</mat-icon>
+            </button>
+            <div class="month-displayed">{{ financeService.selectedDate().getMonth() | stringifyMonth }}</div>
+            <button class="remove-styles" (click)="changeMonth(1)">
+              <mat-icon role="img" class="month-chevrons" aria-hidden="true" data-mat-icon-type="font">chevron_right</mat-icon>
+            </button>
+          </div>
+          <div class="grid">
+            <div class="monthly-income">
+              <h5 class="kpi-label">Monthly Income</h5>
+              <h2 class="kpi-value">{{ monthlyTotals().income | currency }}</h2>
+            </div>
+            <div class="monthly-expenses">
+              <h5 class="kpi-label">Monthly Expenses</h5>
+              <h2 class="kpi-value">{{ monthlyTotals().expense | currency }}</h2>
+            </div>
+            <div class="monthly-net">
+              <h5 class="kpi-label">Monthly Net</h5>
+              <h2 class="kpi-value">{{ netMonthlyBalance() | currency}}</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  

@@ -1,0 +1,41 @@
+.card {
+    background-color: transparent;
+}
+
+h2, h5 {
+    color: white;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+    grid-gap: 1.429em;
+}
+
+.kpi-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3.429em;
+}
+
+.kpi-label {
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+.month-displayed {
+    color: white;
+}
+
+.month-chevrons {
+    font-size: 18px; 
+    height: 18px; 
+    width: 18px;
+    color: white;
+    border: 1px solid white;
+    padding: 0.875rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}

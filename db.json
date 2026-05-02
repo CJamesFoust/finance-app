@@ -1,0 +1,245 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "description": "April Transaction 1",
+      "amount": 295.58,
+      "category": "Entertainment",
+      "type": "expense",
+      "date": "2026-04-05"
+    },
+    {
+      "id": "2",
+      "description": "April Transaction 2",
+      "amount": 176.38,
+      "category": "Utilities",
+      "type": "expense",
+      "date": "2026-04-13"
+    },
+    {
+      "id": "3",
+      "description": "April Transaction 3",
+      "amount": 44.71,
+      "category": "Salary",
+      "type": "income",
+      "date": "2026-04-18"
+    },
+    {
+      "id": "4",
+      "description": "April Transaction 4",
+      "amount": 262.81,
+      "category": "Salary",
+      "type": "income",
+      "date": "2026-04-05"
+    },
+    {
+      "id": "5",
+      "description": "April Transaction 5",
+      "amount": 161.73,
+      "category": "Salary",
+      "type": "income",
+      "date": "2026-04-20"
+    },
+    {
+      "id": "6",
+      "description": "April Transaction 6",
+      "amount": 473.9,
+      "category": "Transportation",
+      "type": "expense",
+      "date": "2026-04-17"
+    },
+    {
+      "id": "7",
+      "description": "April Transaction 7",
+      "amount": 171.2,
+      "category": "Transportation",
+      "type": "expense",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "8",
+      "description": "April Transaction 8",
+      "amount": 492.84,
+      "category": "Entertainment",
+      "type": "expense",
+      "date": "2026-04-17"
+    },
+    {
+      "id": "9",
+      "description": "April Transaction 9",
+      "amount": 14.45,
+      "category": "Utilities",
+      "type": "expense",
+      "date": "2026-04-21"
+    },
+    {
+      "id": "10",
+      "description": "April Transaction 10",
+      "amount": 82.59,
+      "category": "Entertainment",
+      "type": "expense",
+      "date": "2026-04-11"
+    },
+    {
+      "id": "11",
+      "description": "April Transaction 11",
+      "amount": 171.07,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-04-24"
+    },
+    {
+      "id": "12",
+      "description": "April Transaction 12",
+      "amount": 383.5,
+      "category": "Salary",
+      "type": "income",
+      "date": "2026-04-05"
+    },
+    {
+      "id": "13",
+      "description": "April Transaction 13",
+      "amount": 398.49,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-04-16"
+    },
+    {
+      "id": "14",
+      "description": "April Transaction 14",
+      "amount": 460.38,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-04-18"
+    },
+    {
+      "id": "15",
+      "description": "April Transaction 15",
+      "amount": 240.18,
+      "category": "Transportation",
+      "type": "expense",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "16",
+      "description": "March Transaction 1",
+      "amount": 232.63,
+      "category": "Salary",
+      "type": "income",
+      "date": "2026-03-26"
+    },
+    {
+      "id": "17",
+      "description": "March Transaction 2",
+      "amount": 55.72,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-03-09"
+    },
+    {
+      "id": "18",
+      "description": "March Transaction 3",
+      "amount": 66.48,
+      "category": "Utilities",
+      "type": "expense",
+      "date": "2026-03-15"
+    },
+    {
+      "id": "19",
+      "description": "March Transaction 4",
+      "amount": 57.2,
+      "category": "Salary",
+      "type": "income",
+      "date": "2026-03-19"
+    },
+    {
+      "id": "20",
+      "description": "March Transaction 5",
+      "amount": 288.07,
+      "category": "Housing",
+      "type": "expense",
+      "date": "2026-03-12"
+    },
+    {
+      "id": "21",
+      "description": "March Transaction 6",
+      "amount": 202.45,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-03-02"
+    },
+    {
+      "id": "22",
+      "description": "March Transaction 7",
+      "amount": 409.56,
+      "category": "Utilities",
+      "type": "expense",
+      "date": "2026-03-01"
+    },
+    {
+      "id": "23",
+      "description": "March Transaction 8",
+      "amount": 57.31,
+      "category": "Salary",
+      "type": "income",
+      "date": "2026-03-01"
+    },
+    {
+      "id": "24",
+      "description": "March Transaction 9",
+      "amount": 85.03,
+      "category": "Transportation",
+      "type": "expense",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "25",
+      "description": "March Transaction 10",
+      "amount": 61.6,
+      "category": "Housing",
+      "type": "expense",
+      "date": "2026-03-22"
+    },
+    {
+      "id": "26",
+      "description": "March Transaction 11",
+      "amount": 58.01,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-03-20"
+    },
+    {
+      "id": "27",
+      "description": "March Transaction 12",
+      "amount": 222.19,
+      "category": "Entertainment",
+      "type": "expense",
+      "date": "2026-03-15"
+    },
+    {
+      "id": "28",
+      "description": "March Transaction 13",
+      "amount": 427.2,
+      "category": "Housing",
+      "type": "expense",
+      "date": "2026-03-13"
+    },
+    {
+      "id": "29",
+      "description": "March Transaction 14",
+      "amount": 270.61,
+      "category": "Housing",
+      "type": "expense",
+      "date": "2026-03-08"
+    },
+    {
+      "id": "30",
+      "description": "March Transaction 15",
+      "amount": 37.75,
+      "category": "Salary",
+      "type": "income",
+      "date": "2026-03-06"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

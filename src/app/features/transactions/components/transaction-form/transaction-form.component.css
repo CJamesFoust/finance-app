@@ -1,0 +1,24 @@
+.mat-icon {
+  color: var(--ui-color-key);
+  font-size: var(--btn-size);
+  height: var(--btn-size);
+  width: var(--btn-size);
+  --btn-size: 28px;
+}
+
+.btn-dark {
+    --bs-btn-color: var(--ui-color-key);
+    --bs-btn-bg: #FFF;
+    --bs-btn-border-color: var(--ui-color-key);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--ui-color-key);
+    --bs-btn-hover-border-color: var(--ui-color-key);
+    --bs-btn-focus-shadow-rgb: 66, 70, 73;
+    --bs-btn-active-color: var(--ui-color-key)
+    --bs-btn-active-bg: #FFF;
+    --bs-btn-active-border-color: var(--ui-color-key);
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: var(--ui-color-key);
+    --bs-btn-disabled-bg: #FFF;
+    --bs-btn-disabled-border-color: var(--ui-color-key);
+}

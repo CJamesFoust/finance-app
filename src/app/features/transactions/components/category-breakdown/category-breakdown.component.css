@@ -1,0 +1,50 @@
+.category-item {
+  margin-bottom: 1.5rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.category-info {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.progress-container {
+  height: 8px;
+  background-color: #e2e8f0; /* Light gray track */
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.25rem;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: #10b981; /* Matching your emerald green theme */
+  transition: width 0.5s ease-in-out; /* Smooth growth when month changes */
+}
+
+.category-percentage {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.container .category-container:nth-child(1) .progress-bar {
+    background: #FF6384;
+}
+
+.container .category-container:nth-child(2) .progress-bar {
+    background: #36A2EB;
+}
+
+.container .category-container:nth-child(3) .progress-bar {
+    background: #FFCE56;
+}
+
+.container .category-container:nth-child(4) .progress-bar {
+    background: #4BC0C0;
+}
+
+.container .category-container:nth-child(5) .progress-bar {
+    background: #9966FF;
+}
